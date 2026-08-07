@@ -13,12 +13,12 @@ hardware and keep the original recovery image available.
 
 ## Current release
 
-`CF-E314N-VLAN-2.6.1.6.bin`
+`CF-E314N-VLAN-2.6.1.7.bin`
 
 SHA-256:
 
 ```text
-66f14a400ad735b4277c6721468b063c34a3a64ab70cdd4726190d156e39281c
+75b7d4e3e910a34b1386fed73e8c276a6a7cfa9bab5fc20b5f457b7ff3ba8b44
 ```
 
 Download the binary from the GitHub Releases page. Verify the checksum before
@@ -39,6 +39,7 @@ uploading it.
 - Removes the administrator password from successful-login log messages.
 - Preserves per-device generation of Dropbear SSH host keys.
 - Includes DEUS_GROUP branding.
+- Uses the new DEUS_GROUP network-firmware logo throughout the web interface.
 
 ## Installation
 
@@ -67,8 +68,8 @@ herstel.
   software stack. Hardening does not make that platform equivalent to a current
   OpenWrt release.
 - Version `2.6.1.5` was observed booting successfully on the target device.
-  Version `2.6.1.6` contains the same image plus the dnsmasq `--bind-dynamic`
-  correction and has passed static image, CRC, extraction and script checks.
+  Version `2.6.1.7` retains the later dnsmasq correction, adds the new branding,
+  and has passed static image, CRC, extraction and embedded-asset checks.
 - A CF-E314N hardware revision with a different flash layout may be
   incompatible.
 
