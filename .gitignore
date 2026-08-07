@@ -1,0 +1,7 @@
+*.bin
+*.img
+*.squashfs
+*.tar
+*.tar.gz
+*.zip
+
