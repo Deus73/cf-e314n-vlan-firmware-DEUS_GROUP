@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.1.7 — 2026-08-07
+
+- Replaced all firmware web-interface branding with the new DEUS_GROUP logo.
+- Added a compact transparent logo optimized for the desktop and mobile UI.
+- Updated the GitHub repository branding to match the firmware.
+
 ## 2.6.1.6 — 2026-08-07
 
 - Bind dnsmasq dynamically and explicitly to LAN to prevent cross-interface
@@ -16,4 +22,3 @@
 - Fix dnsmasq clean-boot directory creation.
 - Fix station-interface MAC configuration and active-interface handling.
 - Add DEUS_GROUP branding.
-
