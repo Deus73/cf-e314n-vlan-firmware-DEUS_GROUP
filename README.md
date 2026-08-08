@@ -13,12 +13,12 @@ hardware and keep the original recovery image available.
 
 ## Current release
 
-`CF-E314N-VLAN-2.6.1.7.bin`
+`CF-E314N-VLAN-2.6.1.8.bin`
 
 SHA-256:
 
 ```text
-75b7d4e3e910a34b1386fed73e8c276a6a7cfa9bab5fc20b5f457b7ff3ba8b44
+b220fc4fe27a52b7e46c8022d318997211de46e0b3a1a62a25d08e2006283ddc
 ```
 
 Download the binary from the GitHub Releases page. Verify the checksum before
@@ -32,6 +32,7 @@ uploading it.
 - Uses Dutch `NL` wireless regulatory settings.
 - Configures CET/CEST with automatic European daylight-saving transitions.
 - Uses Dutch and European NTP pools and prevents DHCP from replacing them.
+- Applies automatic CET/CEST daylight saving when Amsterdam is selected.
 - Disables WPS by default.
 - Restricts SSH to LAN and disables WAN SSH by default.
 - Disables unused WAN RADIUS CoA and WTP management ports by default.
@@ -68,8 +69,9 @@ herstel.
   software stack. Hardening does not make that platform equivalent to a current
   OpenWrt release.
 - Version `2.6.1.5` was observed booting successfully on the target device.
-  Version `2.6.1.7` retains the later dnsmasq correction, adds the new branding,
-  and has passed static image, CRC, extraction and embedded-asset checks.
+  Version `2.6.1.8` retains the later dnsmasq correction and new branding,
+  fixes Amsterdam daylight saving, and has passed static image, CRC, extraction,
+  timezone and embedded-asset checks.
 - A CF-E314N hardware revision with a different flash layout may be
   incompatible.
 

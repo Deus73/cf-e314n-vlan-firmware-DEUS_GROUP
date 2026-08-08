@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.6.1.8 — 2026-08-08
+
+- Fix the Amsterdam selector overwriting the automatic timezone with fixed CET.
+- Apply CEST (UTC+2) in summer and CET (UTC+1) in winter automatically.
+- Clarify the Amsterdam timezone label with both standard and daylight offsets.
+
 ## 2.6.1.7 — 2026-08-07
 
 - Replaced all firmware web-interface branding with the new DEUS_GROUP logo.
